@@ -306,25 +306,70 @@
               
 
               <li><a 
-                  href="https://FirstTestStation.github.io/FTS_Website/software/OpenTAP_Plugin/" >OpenTAP Plugin</a></li>
-              
-
-              
-
-              <li><a 
-                  href="https://FirstTestStation.github.io/FTS_Website/software/OpenTAP_TestPlan/" >OpenTAP Test Plan</a></li>
-              
-
-              
-
-              <li><a 
-                  href="https://FirstTestStation.github.io/FTS_Website/software/OperatorGUI_Plugin/" >Operator GUI Plugin</a></li>
+                  href="https://FirstTestStation.github.io/FTS_Website/software/FTS_Simulator/" >FTS Simulator</a></li>
               
 
               
 
               <li><a 
                   href="https://FirstTestStation.github.io/FTS_Website/software/Resources/" >Project Resources</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/plugins/" >Plugins</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/InterconnectIO/" >OpenTAP InterconnectIO</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/DMM/" >OpenTAP DMM</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/AWG/" >OpenTAP AWG</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/PSU/" >OpenTAP PSU</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/SCOPE/" >OpenTAP SCOPE</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/Operator_GUI/" >OpenTAP Operator GUI</a></li>
               
             </ul>
 
@@ -418,6 +463,14 @@
       
       <ul class="right">
         
+
+        
+
+
+
+        
+        
+          
 
         
 
@@ -654,7 +707,7 @@
           <section id="subfooter-right" class="small-12 medium-6 columns">
             <ul class="inline-list social-icons">
             
-              <li><a href="http://github.com/dlock8" target="_blank" class="icon-github" title="Code und mehr..."></a></li>
+              <li><a href="https://firstteststation.github.io/FTS_Website/" target="_blank" class="icon-github" title="First TestStation Project"></a></li>
             
             </ul>
           </section>

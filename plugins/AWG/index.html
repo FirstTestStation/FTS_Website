@@ -1,0 +1,831 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>OpenTAP Plugin of Arbitrary Waveform Generator (AWG)</title>
+
+    <link rel="stylesheet" type="text/css" href="https://FirstTestStation.github.io/FTS_Website/assets/css/styles_feeling_responsive.css">
+
+  
+
+	<script src="https://FirstTestStation.github.io/FTS_Website/assets/js/modernizr.min.js"></script>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/webfont/1.5.18/webfont.js"></script>
+	<script>
+		WebFont.load({
+			google: {
+				families: [ 'Lato:400,700,400italic:latin', 'Volkhov::latin' ]
+			}
+		});
+	</script>
+
+	<noscript>
+		<link href='http://fonts.googleapis.com/css?family=Lato:400,700,400italic%7CVolkhov' rel='stylesheet' type='text/css'>
+	</noscript>
+
+
+	<!-- Search Engine Optimization -->
+	<meta name="description" content="Develop tests faster with ready-made AWG test steps for OpenTAP: choose the waveform, frequency, amplitude and offset, and enable the output without writing instrument code.">
+	<meta name="google-site-verification" content="Vk0IOJ2jwG_qEoG7fuEXYqv0m2rLa8P778Fi_GrsgEQ">
+	<meta name="msvalidate.01" content="0FB4C028ABCF07C908C54386ABD2D97F" >
+	
+	
+	
+	<link rel="canonical" href="https://FirstTestStation.github.io/FTS_Website/plugins/AWG/">
+
+
+	<!-- Facebook Open Graph -->
+	<meta property="og:title" content="OpenTAP Plugin of Arbitrary Waveform Generator (AWG)">
+	<meta property="og:description" content="Develop tests faster with ready-made AWG test steps for OpenTAP: choose the waveform, frequency, amplitude and offset, and enable the output without writing instrument code.">
+	<meta property="og:url" content="https://FirstTestStation.github.io/FTS_Website/plugins/AWG/">
+	<meta property="og:locale" content="en_EN">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="First TestStation">
+	<meta property="og:image" content="/FTS_Website/images/Model_Awg.png">
+	
+
+
+	
+
+	<link type="text/plain" rel="author" href="https://FirstTestStation.github.io/FTS_Website/humans.txt">
+
+	
+
+	
+
+	<link rel="icon" sizes="32x32" href="https://firstteststation.github.io/FTS_Website/assets/img/favicon-32x32.png">
+
+	<link rel="icon" sizes="192x192" href="https://firstteststation.github.io/FTS_Website/assets/img/touch-icon-192x192.png">
+
+	<link rel="apple-touch-icon-precomposed" sizes="180x180" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-180x180-precomposed.png">
+
+	<link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-152x152-precomposed.png">
+
+	<link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-144x144-precomposed.png">
+
+	<link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-120x120-precomposed.png">
+
+	<link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-114x114-precomposed.png">
+
+	
+	<link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-76x76-precomposed.png">
+
+	<link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-72x72-precomposed.png">
+
+	<link rel="apple-touch-icon-precomposed" href="https://firstteststation.github.io/FTS_Website/assets/img/apple-touch-icon-precomposed.png">	
+
+	<meta name="msapplication-TileImage" content="https://firstteststation.github.io/FTS_Website/assets/img/msapplication_tileimage.png">
+
+	<meta name="msapplication-TileColor" content="#fabb00">
+
+
+	
+
+	
+
+
+</head>
+<body id="top-of-page" class="page-fullwidth">
+	
+	
+<div id="navigation" class="sticky">
+  <nav class="top-bar" role="navigation" data-topbar data-options="scrolltop: false">
+    <ul class="title-area">
+      <li class="name">
+        <h1 class="hide-for-large-up"><a href="https://FirstTestStation.github.io/FTS_Website" class="icon-tree"> First TestStation</a>
+        </h1>
+      </li>
+      <!-- Remove the class "menu-icon" to get rid of menu icon. Take out "Menu" to just have icon alone -->
+      <li class="toggle-topbar toggle-topbar-click menu-icon"><a><span>Nav</span></a></li>
+    </ul>
+    <section class="top-bar-section">
+      
+      <ul class="left">
+        
+
+        
+
+        
+        
+
+        
+        
+        <li><a 
+            href="https://FirstTestStation.github.io/FTS_Website/" >Home</a></li>
+          <li class="divider"></li>
+
+          
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+        <li><a 
+            href="https://FirstTestStation.github.io/FTS_Website/purpose/" >Purpose</a></li>
+          <li class="divider"></li>
+
+          
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/design/" >Design</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/design/TestStationBlockDiagram/" >TestStation Drawing</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/design/InterconnectBlockDiagram/" >Interconnect IO BOX Diagram</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/design/InterconnectIOBlockDiagram/" >Interconnect IO Board Block Diagram</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/design/SelftestBlockDiagram/" >SelfTest Board Block Diagram</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/hardware/" >Hardware</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/hardware/InterconnectOpenBox/" >InterconnectIO Project</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/hardware/InterconnectBox/" >InterconnectIO Box</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/hardware/InterconnectBoardPCB/" >InterconnectIO Board PCB</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/hardware/SelftestBoardPCB/" >Selftest Board PCB</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/hardware/DUT_Fixtures/" >InterconnectIO DUT Fixtures</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/firmware/" >Firmware</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/firmware/Master_IO_Firmware/" >Pico Master Firmware</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/firmware/Slave_IO_Firmware/" >Pico Slave Firmware</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/firmware/Selftest_Firmware/" >Pico Selftest Firmware</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/software/" >Software</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/software/Test_Plan/" >Test Plan Strategy</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/software/OpenTAP_TestPlan_Creation/" >Test Plan Creation</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/software/FTS_Simulator/" >FTS Simulator</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/software/Resources/" >Project Resources</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/plugins/" >Plugins</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/InterconnectIO/" >OpenTAP InterconnectIO</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/DMM/" >OpenTAP DMM</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/AWG/" >OpenTAP AWG</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/PSU/" >OpenTAP PSU</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/SCOPE/" >OpenTAP SCOPE</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/plugins/Operator_GUI/" >OpenTAP Operator GUI</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/documentation/" >Documentation</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/documentation/project-gallery/" >Photos Gallery</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/changelog/" >Changelog</a></li>
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/roadmap/" >Roadmap</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+
+        
+        
+
+          <li class="has-dropdown">
+            <a  href="https://FirstTestStation.github.io/FTS_Website/blog/" >Blog</a>
+
+            <ul class="dropdown">
+              
+
+              
+
+              <li><a 
+                  href="https://FirstTestStation.github.io/FTS_Website/blog/archive/" >Blog Archive</a></li>
+              
+            </ul>
+
+          </li>
+          <li class="divider"></li>
+          
+          
+          
+
+        
+
+        
+        
+          
+
+        
+
+        
+        
+          
+          
+      </ul>
+
+
+      
+      <ul class="right">
+        
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+          
+
+        
+
+
+
+        
+        
+        
+        
+        <li class="divider"></li>
+        <li><a 
+            href="https://FirstTestStation.github.io/FTS_Website/search/" >Search</a></li>
+
+          
+          
+          
+          
+
+        
+
+
+
+        
+        
+        
+        
+        <li class="divider"></li>
+        <li><a 
+            href="https://FirstTestStation.github.io/FTS_Website/contact/" >Contact</a></li>
+
+          
+          
+          
+          
+          
+      </ul>
+
+    </section>
+  </nav>
+</div><!-- /#navigation -->
+	
+
+	
+
+<div id="masthead-no-image-header">
+	<div class="row">
+		<div class="small-12 columns">
+			<a id="logo" href="https://firstteststation.github.io/FTS_Website/" title="First TestStation – A Low Cost Flexible TestStation">
+				<img src="https://FirstTestStation.github.io/FTS_Website/assets/img/logo.svg" alt="First TestStation – A Low Cost Flexible TestStation">
+			</a>
+		</div><!-- /.small-12.columns -->
+	</div><!-- /.row -->
+</div><!-- /#masthead -->
+
+
+
+
+<nav class="breadcrumbs" role="menubar" aria-label="breadcrumbs">
+ <a href="https://FirstTestStation.github.io/FTS_Website">Start</a>
+ 
+   
+    
+        <a href="https://FirstTestStation.github.io/FTS_Website/plugins/">plugins</a>
+    
+  
+    
+        <a class="current">OpenTAP Plugin of Arbitrary Waveform Generator (AWG)</a>
+    
+  
+</nav>
+
+
+
+
+
+
+
+
+	
+<div class="row t30">
+	<div class="small-12 columns">
+		<img src="/FTS_Website/images/Model_Awg.png" width="970" alt="OpenTAP Plugin of Arbitrary Waveform Generator (AWG)">
+		
+	</div><!-- /.small-12.columns -->
+</div><!-- /.row -->
+
+
+
+<div class="row t30">
+	<div class="medium-12 columns">
+		<article>
+			<header>
+				<p class="subheadline">plugins</p>
+				<h1>OpenTAP Plugin of Arbitrary Waveform Generator (AWG)</h1>
+			</header>
+
+			
+			<p class="teaser">
+				Develop tests faster with ready-made AWG test steps for OpenTAP: choose the waveform, frequency, amplitude and offset, and enable the output without writing instrument code.
+			</p>
+			
+
+			<h2 id="what-it-does">What it does</h2>
+
+<p>The AWG plugin lets an OpenTAP test plan control an arbitrary waveform generator (AWG) and generate test signals, without writing instrument code in each test. You choose the waveform, frequency, amplitude and DC offset, and enable the output.</p>
+
+<p>The plugin was developed to support different AWG types from different manufacturers. Each instrument is defined by a set of commands grouped in an XML file.</p>
+
+<p>The plugin is released as <strong>open source</strong>, and we hope to add and validate many more AWGs in the future.</p>
+
+<p><strong>Note:</strong> Only the most common commands and functions are implemented in the plugin, because advanced commands were out of the scope of the First TestStation project.</p>
+
+<h2 id="plugin-description">Plugin Description</h2>
+
+<p>All the Test Steps required to control an <strong>Arbitrary Waveform Generator (AWG)</strong> are grouped in the <strong>FTS_AWG</strong> group of the OpenTAP Editor:</p>
+
+<ul>
+  <li>
+    <p><strong>AWG Function</strong><br />
+Test Step to configure the waveform shape, frequency, amplitude and DC offset. Each parameter can be enabled or disabled individually. It must precede an <code class="language-plaintext highlighter-rouge">AWG Output</code> or <code class="language-plaintext highlighter-rouge">AWG Measure</code> step.</p>
+  </li>
+  <li>
+    <p><strong>AWG Output</strong><br />
+Test Step to enable or disable the output terminal. It can optionally query the instrument to verify the output state and publish the result.</p>
+  </li>
+  <li>
+    <p><strong>AWG Measure</strong><br />
+Test Step to read back a configured parameter (frequency, amplitude or DC offset) from the instrument. It applies a low and a high limit to give a pass/fail verdict, and it outputs the value and its unit.</p>
+  </li>
+  <li>
+    <p><strong>AWG Command</strong><br />
+Test Step to send a SCPI command to the instrument. The command can be selected from the predefined list, typed manually, or selected with parameters. A follow-up query can optionally be compared against an expected value to check that the instrument accepted the command.</p>
+  </li>
+  <li>
+    <p><strong>AWG Query</strong><br />
+Test Step to send a SCPI query and return the response. The query can be selected from the predefined list or typed manually, and the response can optionally be checked for an expected string.</p>
+  </li>
+</ul>
+
+<p>A typical sequence is <code class="language-plaintext highlighter-rouge">AWG Function</code> to configure the signal, <code class="language-plaintext highlighter-rouge">AWG Output</code> to enable it, and optionally <code class="language-plaintext highlighter-rouge">AWG Measure</code> to check what the instrument has accepted.</p>
+
+<p>On instruments with several channels (AFG1022, AFG1062), each step has a <strong>Channel</strong> drop-down to choose the output channel. A test plan saved with one AWG can run on another one: the steps store a standard name (alias) for each setting, and each XML file maps it to the SCPI of its own instrument.</p>
+
+<h3 id="supported-instruments">Supported Instruments</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Model</th>
+      <th>Interface</th>
+      <th>Channels</th>
+      <th>Waveforms</th>
+      <th>Validation status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Keysight / Agilent 33120A</td>
+      <td>RS-232</td>
+      <td>1</td>
+      <td>Sine, Square, Triangle, Ramp, Noise, DC, Sinc, Neg Ramp, Exp Rise/Fall, Cardiac</td>
+      <td>Verified</td>
+    </tr>
+    <tr>
+      <td>Tektronix AFG1022</td>
+      <td>USB (VISA, USB-TMC)</td>
+      <td>2 (AM, FM, FSK, Sweep and Burst on channel 1 only)</td>
+      <td>Sine, Square, Pulse, Ramp, Noise, Triangle, DC, Sinc, Neg Ramp, Exp Rise/Fall, Cardiac, Custom ARB</td>
+      <td>Simulated</td>
+    </tr>
+    <tr>
+      <td>Tektronix AFG1062</td>
+      <td>USB (VISA, USB-TMC)</td>
+      <td>2</td>
+      <td>Same as AFG1022</td>
+      <td>Simulated</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The AFG1022 and AFG1062 definitions are built from the AFG1000 Programmer Manual and have not been validated on hardware yet.</p>
+
+<p>Each instrument is described by an XML definition file (SCPI commands, waveforms and their frequency and amplitude limits). Adding a new model requires only a new XML file, with no C# code change.</p>
+
+<h2 id="plugin-location">Plugin Location</h2>
+
+<p>The plugin source code is hosted on the official GitHub repository. In the future, the <strong>AWG</strong> plugin may also be made available directly through the <strong>OpenTAP Package Manager</strong> for easier installation and updates.</p>
+
+<p>🔗 <a href="https://github.com/FirstTestStation/FTS_AWG_OpenTAP_Plugin">OpenTAP AWG Plugin</a></p>
+
+<ul class="side-nav t60">
+
+  
+
+    
+
+  
+</ul>
+
+
+		</article>
+	</div><!-- /.medium-12.columns -->
+</div><!-- /.row -->
+
+
+
+
+	
+	    <div id="up-to-top" class="row">
+      <div class="small-12 columns" style="text-align: right;">
+        <a class="iconfont" href="#top-of-page">&#xf108;</a>
+      </div><!-- /.small-12.columns -->
+    </div><!-- /.row -->
+
+
+    <footer id="footer-content" class="bg-grau">
+      <div id="footer">
+        <div class="row">
+          <div class="medium-6 large-5 columns">
+            <h5 class="shadow-black">About This Site</h5>
+
+            <p class="shadow-black">
+              »First TestStation« is a starting test solution to be used to validate electronics boards and system.
+            </p>
+          </div><!-- /.large-6.columns -->
+
+
+          <div class="small-6 medium-3 large-3 large-offset-1 columns">
+            
+
+
+          </div><!-- /.large-4.columns -->
+
+
+          <div class="small-6 medium-3 large-3 columns">
+            
+              
+                <h5 class="shadow-black">Thanks</h5>
+              
+            
+              
+            
+
+            <ul class="no-bullet shadow-black">
+            
+              
+                <li >
+                  <a href="https://FirstTestStation.github.io/FTS_Website"  title=""></a>
+                </li>
+            
+              
+                <li class="network-entypo" >
+                  <a href="https://phlow.github.io/feeling-responsive/" target="_blank"  title="Based On Feeling Responsive jekyll theme">Website Theme by Phlow: feeling responsive</a>
+                </li>
+            
+            </ul>
+          </div><!-- /.large-3.columns -->
+        </div><!-- /.row -->
+
+      </div><!-- /#footer -->
+
+
+      <div id="subfooter">
+        <nav class="row">
+          <section id="subfooter-left" class="small-12 medium-6 columns credits">
+            
+          </section>
+
+          <section id="subfooter-right" class="small-12 medium-6 columns">
+            <ul class="inline-list social-icons">
+            
+              <li><a href="https://firstteststation.github.io/FTS_Website/" target="_blank" class="icon-github" title="First TestStation Project"></a></li>
+            
+            </ul>
+          </section>
+        </nav>
+      </div><!-- /#subfooter -->
+    </footer>
+
+	
+
+	
+
+
+<script src="https://FirstTestStation.github.io/FTS_Website/assets/js/javascript.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
