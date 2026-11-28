@@ -9,6 +9,12 @@ header:
 permalink: "/changelog/"
 ---
 
+2026-10-10 // FTS Simulator
+:   Completed FTS Simulator and Tutorials.
+
+2026-08-02 // Instrument Plugin
+:   Completed OpenTAP plugin for Instrument (DMM, SCOPE, AWG and PSU)
+
 2026-01-20 // Operator GUI
 :   Completed OpenTAP plugin for the Operator GUI
 

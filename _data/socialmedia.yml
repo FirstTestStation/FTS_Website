@@ -1,7 +1,7 @@
 - name: GitHub
-  url: http://github.com/dlock8
+  url: https://firstteststation.github.io/FTS_Website/
   class: icon-github
-  title: Code und mehr...
+  title: First TestStation Project
 
 # - name: YouTube
 #   url: http://www.youtube.com/PhlowMedia

@@ -57,14 +57,30 @@
     url: "/software/Test_Plan/"
   - title: "Test Plan Creation"
     url: "/software/OpenTAP_TestPlan_Creation/"
-  - title: "OpenTAP Plugin"
-    url: "/software/OpenTAP_Plugin/"
-  - title: "OpenTAP Test Plan"
-    url: "/software/OpenTAP_TestPlan/"
-  - title: "Operator GUI Plugin"
-    url: "/software/OperatorGUI_Plugin/"
+  - title: "FTS Simulator"
+    url: "/software/FTS_Simulator/"   
   - title: "Project Resources"
     url: "/software/Resources/"
+
+
+- title: "Plugins"
+  url: "/plugins/"
+  side: left
+  dropdown:
+  - title: "OpenTAP InterconnectIO"
+    url: "/plugins/InterconnectIO/"
+  - title: "OpenTAP DMM"
+    url: "/plugins/DMM/"
+  - title: "OpenTAP AWG"
+    url: "/plugins/AWG/"
+  - title: "OpenTAP PSU"
+    url: "/plugins/PSU/"
+  - title: "OpenTAP SCOPE"
+    url: "/plugins/SCOPE/"
+  - title: "OpenTAP Operator GUI"
+    url: "/plugins/Operator_GUI/"
+
+
 
 - title: Documentation
   url: "/documentation/"

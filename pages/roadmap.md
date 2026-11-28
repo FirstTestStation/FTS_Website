@@ -10,7 +10,6 @@ permalink           : "/roadmap/"
 
 ## TO DO
 
-• Integrate test instruments into the FTS project  <br>
-• Create an OpenTAP test plan sequence including the complete instrumentation set  <br>
+• Release OpenTAP plugin <br>  
 • Mechanically integrate test instruments into a standard **19-inch rack**<br>  
 • Complete project documentation  <br>

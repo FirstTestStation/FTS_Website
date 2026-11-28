@@ -43,15 +43,23 @@ gallery:
     - image_url: gallery-image-20.jpg
       caption: Selftest completed without errors
     - image_url: gallery-image-50.jpg
-      caption:  Setup updated with Raspberry pi 5
+      caption:  Setup updated with Raspberry PI 5
     - image_url: gallery-image-51.jpg
-      caption:  Cutecom settings with Raspberry pi 5
+      caption:  Cutecom settings with Raspberry PI 5
     - image_url: gallery-image-60.jpg
-      caption:  Connector Board receptacles Din41612
+      caption:  Connector Board receptacles DIN 41612
     - image_url: gallery-image-61.jpg
-      caption:  Single Connector Board receptacle Din41612
+      caption:  Single Connector Board receptacle DIN 41612
     - image_url: gallery-image-62.jpg
       caption:  Communication Fixture
+    - image_url: gallery-image-70.jpg
+      caption:  FirstTestStation with Selftest Board
+    - image_url: gallery-image-71.jpg
+      caption:  FirstTestStation with Dut Cable Board
+    - image_url: gallery-image-72.jpg
+      caption:  FirstTestStation with Dut I2C module
+    - image_url: gallery-image-73.jpg
+      caption:  FirstTestStation with Dut SPI module
 
 
 

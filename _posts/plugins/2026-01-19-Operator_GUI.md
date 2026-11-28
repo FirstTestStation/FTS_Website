@@ -1,12 +1,12 @@
 ---
 layout: page-fullwidth
-subheadline: software
+subheadline: plugins
 title:  "OpenTAP Operator GUI"
 teaser: "The Operator GUI is a test sequencer execution interface intended for use in production. It controls the execution of OpenTAP test plans, guides the operator through required actions, and provides clear real-time status and pass/fail results."
 meta_teaser: "A production operator interface for executing OpenTAP test sequences in a manufacturing environment."
 breadcrumb: true
 categories:
-    - software
+    - plugins
 tags:
     - blog
     - content

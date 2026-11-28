@@ -1,20 +1,20 @@
 ---
 layout: page-fullwidth
-subheadline: software
+subheadline: plugins
 title:  "OpenTAP Plugin of InterconnectIO Box"
-teaser: "Integrate and automate your testing process with the OpenTAP Plugin for the InterconnectIO Box on the First TestStation!"
-meta_teaser: ""
+teaser: "Develop tests faster with ready-made InterconnectIO Box test steps for OpenTAP: route signals, read and drive digital and analog I/O, and talk to your DUT over I2C, SPI and serial without writing instrument code."
+meta_teaser: "OpenTAP plugin for the FTS InterconnectIO Box: ready-made test steps for relays, digital and analog I/O, I2C, SPI and serial. Open source."
 breadcrumb: true
 categories:
-    - software
+    - plugins
 tags:
     - blog
     - content
     - post
     - post format
 image:
-    title: TAP_plugin.jpg
-    thumb: TAP_plugin.jpg
+    title: Model_InterconnectIO.png
+    thumb: Model_InterconnectIO.png
 
 ---
 
@@ -34,19 +34,6 @@ All the necessary Test Steps for communicating with the selected instruments (In
 In essence, the plugin transforms the InterconnectIO Box from standalone hardware into a fully integrated, intelligent component of your test workflow — greatly enhancing its usability and performance.
 
 If you’re interested in exploring further, visit the [OpenTAP documentation](https://doc.opentap.io/) for in-depth information on plugin development and usage.
-
-## InterconnectIO Box Plugin
-
-As shown in the image above, the actual plugin for the **InterconnectIO Box** includes the following components, all integrated within the same plugin package:
-
-1. **InterconnectIO Plugin**  
-   This plugin groups together all the Test Steps required to execute the full range of functions available on the InterconnectIO Box.
-
-2. **DUT Plugin**  
-   This plugin defines the **Device Under Test (DUT)**. According to our DUT strategy, each DUT should include a 1-Wire device, which is read and validated before power is applied. This plugin is responsible for defining the expected 1-Wire data to be validated during the test sequence.
-
-3. **Selftest Board Plugin**  
-   This plugin provides communication with the **Selftest Board**, and is developed as an integrated part of the InterconnectIO Box Plugin. While it's not required when the DUT is not a Selftest Board, it adds powerful and maintainable Test Steps for internal diagnostics and validation.
 
 
 ## Plugin Description

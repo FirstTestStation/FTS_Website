@@ -106,8 +106,7 @@ The Test Steps has been divided in Four Main categories:
 
 **3. Sweep Flow Control**  
 - Sweep Loop, Sweep Range, CSV Sweep, Sweep Parameter  
-- Requires OpenTAP Demonstration plugin  
-- Simulated battery testing and temperature chamber examples  
+- Use the Dialog or Delay test step to capture the sweep value
 
 **4. InterconnectIO Examples**  
 - Validation of the FTS_InterconnectIOBox plugin  
