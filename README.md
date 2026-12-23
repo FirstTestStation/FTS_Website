@@ -71,39 +71,74 @@ Each repository in this project serves a unique purpose. Below is an overview of
    - **Purpose**: Contains the website files, including documentation, images, and styles for presenting project information to users.
    - **Key Files**: `index.html`, `styles.css`, `images/`
 
-3. **[InterconnectIO Box Repository](https://github.com/FirstTestStation/InterconnectIO_Box)**  
+3. **[FTS Rackmount](https://github.com/FirstTestStation/FTS_Rackmount)**  
+   - **Purpose**: Contains the mechanical design of the 19-inch rackmount that holds the test station instruments.
+   - **Key Files**: `README.md`
+
+4. **[InterconnectIO Box Repository](https://github.com/FirstTestStation/InterconnectIO_Box)**  
    - **Purpose**: Stores CAD files and assembly guides for the mechanical assembly of the project.
    - **Key Files**: `Freecad/`, `assembly_instructions.pdf`, `README.md`
 
-4. **[InterconnectIO Board Repository](https://github.com/FirstTestStation/InterconnectIO_Board)**  
+5. **[InterconnectIO Board Repository](https://github.com/FirstTestStation/InterconnectIO_Board)**  
    - **Purpose**: Contains the electrical schematics and PCB layout files for the InterconnectIO Board.
    - **Key Files**: `schematics`, `BOM/` `interconnect.kicad_pcb`, `README.md`
 
-5. **[Firmware Master Repository](https://github.com/FirstTestStation/InterconnectIO_Master_Firmware)**  
+6. **[Firmware Master Repository](https://github.com/FirstTestStation/InterconnectIO_Master_Firmware)**  
    - **Purpose**: Holds the firmware source code and related files for the Master Pico used in the InterconnectIO Board.
    - **Key Files**: `firmware/`, `master.c`, `README.md`
 
-6. **[Firmware Slave Repository](https://github.com/FirstTestStation/InterconnectIO_Slave_Firmware)**  
+7. **[Firmware Slave Repository](https://github.com/FirstTestStation/InterconnectIO_Slave_Firmware)**  
    - **Purpose**: Holds the firmware source code and related files for the Slave Pico used in the InterconnectIO Board.
    - **Key Files**: `firmware/`, `slave.c`, `README.md`
 
-7. **[Selftest Board Repository](https://github.com/FirstTestStation/Selftest_Board)**  
+8. **[Selftest Board Repository](https://github.com/FirstTestStation/Selftest_Board)**  
    - **Purpose**: Includes the design files and firmware for the Selftest Board used in the FirstTestStation.
    - **Key Files**: `schematics`, `BOM/` `selftest.kicad_pcb`, `README.md`
 
-8. **[Firmware Selftest Repository](https://github.com/FirstTestStation/Selftest_code_Firmware)**  
+9. **[Firmware Selftest Repository](https://github.com/FirstTestStation/Selftest_code_Firmware)**  
    - **Purpose**: Holds the firmware source code and related files for the Selftest Pico used in the Selftest Board.
    - **Key Files**: `firmware/`, `selftest.c`, `README.md`
 
-9. **[OpenTAP Selftest Test Plan](https://github.com/FirstTestStation/FTS_Selftest_OpenTAP_TestPlan)**  
-   - **Purpose**: Holds the OpenTAP Test Plan sequence (TapPlan)  to execute the selftest on InterconnectIO Box 
-   - **Key Files**: `TestPlan/`, `README.md`
+10. **[OpenTAP Selftest Test Plan](https://github.com/FirstTestStation/FTS_Selftest_OpenTAP_TestPlan)**  
+    - **Purpose**: Holds the OpenTAP Test Plan sequence (TapPlan) to execute the selftest on InterconnectIO Box
+    - **Key Files**: `TestPlan/`, `README.md`
 
-10. **[OpenTAP InterconnectIO Box Plugin](https://github.com/FirstTestStation/FTS_InterconnectIOBox_OpenTAP_Plugin)**  
-      - **Purpose**: Holds the OpenTAP plugin to help the communication with the InterconnectIO Box 
-      - **Key Files**: `bin/Release/`, `README.md`
+11. **[OpenTAP Operator GUI](https://github.com/FirstTestStation/FTS_OperatorGUI)**  
+    - **Purpose**: Simple WPF application to run OpenTAP test plans on the production floor, with no options and minimal operator training. It does not require the OpenTAP Editor or any license.
+    - **Key Files**: `README.md`
 
+12. **[OpenTAP FTS Simulator](https://github.com/FirstTestStation/FTS_Simulator)**  
+    - **Purpose**: Instrument rack simulator that emulates the SCPI instruments, the InterconnectIO Box and simulated DUTs over virtual serial ports, so test plans can be developed without hardware. Includes 8 tutorials.
+    - **Key Files**: `Instruments/`, `DutProfiles/`, `Tutorial/`, `Installer/`, `README.md`
 
+13. **[OpenTAP InterconnectIO Box Plugin](https://github.com/FirstTestStation/FTS_InterconnectIOBox_OpenTAP_Plugin)**  
+    - **Purpose**: Holds the OpenTAP plugin to help the communication with the InterconnectIO Box
+    - **Key Files**: `bin/Release/`, `README.md`
+
+14. **[OpenTAP DMM Plugin](https://github.com/FirstTestStation/FTS-OpenTAP-DMM-Plugin)**  
+    - **Purpose**: Generic OpenTAP digital multimeter plugin for SCPI instruments, using XML-defined command sets (Fluke 8808A, Keysight 34401A).
+    - **Key Files**: `Validation/`, `README.md`
+
+15. **[OpenTAP AWG Plugin](https://github.com/FirstTestStation/FTS-OpenTAP-AWG-Plugin)**  
+    - **Purpose**: Generic OpenTAP arbitrary waveform generator plugin for SCPI instruments, using XML-defined command sets (Keysight 33120A, Tektronix AFG1022 and AFG1062).
+    - **Key Files**: `Validation/`, `README.md`
+
+16. **[OpenTAP PSU Plugin](https://github.com/FirstTestStation/FTS-OpenTAP-PSU-Plugin)**  
+    - **Purpose**: Generic OpenTAP power supply plugin for SCPI instruments, using XML-defined command sets (Keysight E3644A, Tektronix PWS4000, Rigol DP821).
+    - **Key Files**: `PsuModels/`, `Validation/`, `README.md`
+
+17. **[OpenTAP SCOPE Plugin](https://github.com/FirstTestStation/FTS-OpenTAP-SCOPE-Plugin)**  
+    - **Purpose**: Generic OpenTAP oscilloscope plugin for SCPI instruments, using XML-defined command sets (Tektronix TBS1052B, Keysight EDUX1052A).
+    - **Key Files**: `ScopeModels/`, `Validation/`, `README.md`
+
+18. **[InterconnectIO DUT Fixtures](https://github.com/FirstTestStation/InterconnectIO_DUT_Fixtures)**  
+    - **Purpose**: Hardware fixtures to connect a DUT to the InterconnectIO Box: DUT board fixture, DUT cable fixtures and the communication fixture (I2C / SPI / Serial).
+    - **Key Files**: `README.md`
+
+19. **[FTS Project Resources](https://github.com/FirstTestStation/FTS_Project_Resources)**  
+    - **Purpose**: Test cases and example test plans for the station, such as the I2C and SPI ADXL345 module test plans.
+    - **Key Files**: `README.md`
+    
 # Contributing to the Project
 
 We welcome contributions from the community! Whether it's adding new features, improving the documentation, or fixing bugs, your input is valuable. Here’s how you can get involved:
